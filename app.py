@@ -6,8 +6,7 @@ import streamlit as st
 import streamlit.components.v1 as components
 
 # CAMBIA ESTA LINEA por el enlace de tu modelo en GitHub Releases
-MODELO_URL = "https://github.com/TU_USUARIO/TU_REPOSITORIO/releases/download/v1/modelo_comprimido.pkl"
-
+MODELO_URL = "https://github.com/jhanethmachicadolaura/forest_ia/releases/download/v1/modelo_comprimido.pkl"
 st.set_page_config(page_title="IA FORESTAL", page_icon="🌲", layout="wide")
 
 @st.cache_resource(show_spinner="Cargando el modelo... la primera vez tarda unos minutos.")
